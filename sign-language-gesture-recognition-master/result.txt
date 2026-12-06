@@ -1,0 +1,9 @@
+gold, pred
+accept accept
+accept accept
+appear appear
+appear appear
+argentina argentina
+argentina argentina
+away away
+away away
